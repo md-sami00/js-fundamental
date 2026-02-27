@@ -1,8 +1,7 @@
 let username = "sami"
-//var username2 = "using var"
 const username3 = "using const"
 username = "sami"
-// let username2 = 'razak'
+// let username2 = 'jakati'
 //console.log(username)
 
 let score = 100
